@@ -102,7 +102,7 @@ export default function HomePage() {
 
             {/* Subheading */}
             <p className="text-xl md:text-2xl text-muted-foreground mb-12 max-w-4xl mx-auto text-pretty leading-relaxed">
-              Your team's toolkit to stop configuring and start innovating. Convert Bitcoin to Naira instantly, pay
+              Convert Bitcoin to Naira instantly, pay
               merchants directly, and scale the best payment experiences.
             </p>
 
