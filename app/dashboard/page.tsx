@@ -178,8 +178,8 @@ export default function DashboardPage() {
       <div className="max-w-7xl mx-auto px-6 py-8">
         {/* Header */}
         <div className="mb-8 animate-slide-up-fade">
-          <h1 className="text-4xl font-bold text-foreground mb-2 text-balance">Welcome back!</h1>
-          <p className="text-xl text-muted-foreground">Manage your Bitcoin and Naira seamlessly</p>
+          <h1 className="text-4xl font-bold text-foreground mb-2 text-balance">Welcome back, verified user!</h1>
+          <p className="text-xl text-muted-foreground">Your identity is verified. Access trusted merchants with complete confidence.</p>
         </div>
 
         {/* Balance Cards */}

@@ -180,11 +180,11 @@ export default function MerchantOnboardingPage() {
         </div>
       </nav>
 
-      <div className="max-w-4xl mx-auto px-6 py-8">
-        <div className="mb-8 animate-slide-up-fade">
-          <h1 className="text-4xl font-bold text-foreground mb-2 text-balance">Become a PayVeri Merchant</h1>
-          <p className="text-xl text-muted-foreground">Join thousands of businesses accepting Bitcoin payments</p>
-        </div>
+        <div className="max-w-4xl mx-auto px-6 py-8">
+          <div className="mb-8 animate-slide-up-fade">
+            <h1 className="text-4xl font-bold text-foreground mb-2 text-balance">Become a Trusted Merchant</h1>
+            <p className="text-xl text-muted-foreground">Get verified on PayVeri and access customers who verify every transaction. Join 8.5K+ trusted merchants.</p>
+          </div>
 
         {/* Progress Steps */}
         <Card className="mb-8 premium-card animate-scale-fade-in">

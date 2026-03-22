@@ -58,15 +58,15 @@ export default function SignupPage() {
 
           <div className="text-center animate-scale-fade-in" style={{ animationDelay: "0.6s" }}>
             <h1 className="text-5xl font-bold payveri-text-gradient mb-4">PayVeri</h1>
-            <p className="text-muted-foreground text-xl font-medium mb-2">Join the Bitcoin Revolution</p>
-            <p className="text-muted-foreground/80 text-sm">Start converting Bitcoin to Naira today</p>
+            <p className="text-muted-foreground text-xl font-medium mb-2">Payment Platform Built on Trust</p>
+            <p className="text-muted-foreground/80 text-sm">Verify once. Access verified merchants forever.</p>
           </div>
 
           {/* Trust indicators */}
           <div className="flex items-center space-x-8 mt-12 animate-scale-fade-in" style={{ animationDelay: "0.9s" }}>
             <div className="flex items-center space-x-2">
-              <div className="w-3 h-3 bg-green-500 rounded-full animate-bounce-subtle"></div>
-              <span className="text-sm text-muted-foreground font-medium">Instant</span>
+              <div className="w-3 h-3 bg-emerald-500 rounded-full animate-bounce-subtle"></div>
+              <span className="text-sm text-muted-foreground font-medium">Verified</span>
             </div>
             <div className="flex items-center space-x-2">
               <div
@@ -80,7 +80,7 @@ export default function SignupPage() {
                 className="w-3 h-3 bg-primary rounded-full animate-bounce-subtle"
                 style={{ animationDelay: "1s" }}
               ></div>
-              <span className="text-sm text-muted-foreground font-medium">Trusted</span>
+              <span className="text-sm text-muted-foreground font-medium">Accountable</span>
             </div>
           </div>
         </div>

@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Payveri - Bitcoin to Naira",
-  description: "Convert Bitcoin to Naira instantly, pay merchants directly, and scale the best payment experiences.",
+  title: "PayVeri - Payment Platform Built on Trust",
+  description: "Verified users. Trusted merchants. Transparent transactions. PayVeri is the payment platform designed for accountability in emerging markets.",
   generator: "payveri.com",
 }
 
