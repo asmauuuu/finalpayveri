@@ -13,7 +13,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 })
 
-
+export const metadata: Metadata = {
+  title: "Payveri - Bitcoin to Naira",
+  description: "Convert Bitcoin to Naira instantly, pay merchants directly, and scale the best payment experiences.",
+  generator: "payveri.com",
+}
 
 export default function RootLayout({
   children,
